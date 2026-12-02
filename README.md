@@ -1,7 +1,7 @@
 ![header.png](https://i.postimg.cc/5Nm6cjcg/header.png)
 
 ## Cali
-**`Desenvolvedora Backend`**
+
 
 <p align="left">
   <a href="https://github.com/sylksong?tab=repositories&sort=stargazers">
