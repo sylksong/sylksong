@@ -66,30 +66,6 @@
 />
 <img 
     align="left"
-    alt="mySQL"
-    title="mySQL"
-    width="30px"
-    style="padding-right: 10px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-/>
-<img 
-    align="left"
-    alt="FastAPI"
-    title="FastAPI"
-    width="30px"
-    style="padding-right: 10px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"
-/>
-<img 
-    align="left"
-    alt="Postman"
-    title="Postman"
-    width="30px"
-    style="padding-right: 10px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
-/>
-<img 
-    align="left"
     alt="VsCode"
     title="VsCode"
     width="30px"
@@ -107,11 +83,3 @@
 
 <br/>
 <br/>
-
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sylksong/sylksong/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sylksong/sylksong/output/github-contribution-grid-snake.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sylksong/sylksong/output/github-contribution-grid-snake.svg">
-</picture>
-
-
